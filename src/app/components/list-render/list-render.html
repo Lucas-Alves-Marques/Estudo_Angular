@@ -1,0 +1,22 @@
+<div class="class">
+
+    <h1>Animais:</h1>
+    <ul>
+
+        @for (animal of animals; track animal){
+
+            <li>
+
+                {{animal.type}}: {{animal.name}}
+                <br/>
+                <button (click)="showAge(animal)">Mostrar Idade</button>
+                
+            </li>
+            <br/>
+
+        }
+
+    </ul>
+    <h3>{{animalDetails}}</h3>
+
+</div>
